@@ -4,8 +4,6 @@ Saveurs Maison est une application web collaborative dédiée à la découverte 
 
 Elle permet de consulter des recettes, de publier ses propres préparations, d’enregistrer des favoris et de partager son avis. Un espace d’administration permet de vérifier les publications et de gérer le contenu de la plateforme.
 
-Ce projet est réalisé dans le cadre de la formation **Développeur Web et Web Mobile (DWWM)**.
-
 ## Objectifs du projet
 
 - Faciliter la recherche de recettes de cuisine.
